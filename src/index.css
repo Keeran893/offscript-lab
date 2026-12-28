@@ -1,0 +1,40 @@
+
+@import "tailwindcss";
+
+/* =================================
+   OFFSCRIPT LAB — BRAND TOKENS
+================================= */
+
+@theme {
+  /* Brand Colors — Electric Orange */
+  --color-brand-50: #fff1eb;
+  --color-brand-100: #ffdccd;
+  --color-brand-500: #ff7547;
+  --color-brand-600: #ff652f;
+  --color-brand-700: #e94d1b;
+
+  /* Neutral Colors */
+  --color-neutral-50: #f4f1ec;
+  --color-neutral-100: #e5e1dc;
+  --color-neutral-500: #929292;
+  --color-neutral-700: #383838;
+  --color-neutral-900: #111214;
+
+  /* Typography */
+  --font-display: "Inter", sans-serif;
+
+  /* Custom Radius */
+  --radius-card: 1rem;
+  --radius-button: 0.625rem;
+}
+
+/* =================================
+   GLOBAL STYLES
+================================= */
+
+body {
+  margin: 0;
+  font-family: var(--font-display);
+  background: #111214;
+  color: #f4f1ec;
+}
